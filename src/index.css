@@ -186,5 +186,7 @@
   }
   body {
     @apply bg-background text-foreground;
+    @apply text-sm;
+    @apply text-[#e5e9ea];
   }
 }
