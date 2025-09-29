@@ -11,7 +11,7 @@ function App() {
       {/* response display */}
       <div className="bg-blue-300 flex-1 overflow-auto p-2">d</div>
       {/* reasponse form */}
-      <div className="bg-red-300 p-2">d</div>
+      <div className="bg-red-300 p-2 h-45">d</div>
 
     </div>
   )
